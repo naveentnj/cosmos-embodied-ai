@@ -10,6 +10,7 @@ from typing import Any, Dict, List, Type
 from policies.base_policy import BasePolicy
 from policies.cosmos.cosmos_client import CosmosPolicy
 from policies.vla.vla_client import VLAPolicy
+from policies.wam.wam_client import WAMPolicy
 
 
 class PolicyRegistry:
@@ -20,6 +21,9 @@ class PolicyRegistry:
         "cosmos_wam": CosmosPolicy,
         "vla": VLAPolicy,
         "cosmos_reason_vla": VLAPolicy,
+        "wam": WAMPolicy,
+        "wam_edge": WAMPolicy,
+        "wam_nano": WAMPolicy,
     }
 
     @classmethod
@@ -45,5 +49,5 @@ class PolicyRegistry:
     @classmethod
     def list_ids(cls) -> List[str]:
         """List all canonical policy IDs."""
-        return ["cosmos", "vla", "cosmos_wam", "cosmos_reason_vla"]
+        return ["cosmos", "vla", "cosmos_wam", "cosmos_reason_vla", "wam", "wam_edge", "wam_nano"]
 
