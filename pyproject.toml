@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cosmos-robotics-lab"
+version = "0.1.0"
+description = "Plug-and-Play Multi-Humanoid and Robotic Arm Simulation & Policy Evaluation Suite with NVIDIA Cosmos 3 Edge World Action Models"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [
+    { name = "Cosmos Robotics Lab Developers" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24.0",
+    "torch>=2.0.0",
+    "pyyaml>=6.0",
+    "websockets>=12.0",
+    "msgpack>=1.0.0",
+    "msgpack-numpy>=0.4.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]

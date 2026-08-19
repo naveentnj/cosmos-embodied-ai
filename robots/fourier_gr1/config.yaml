@@ -1,0 +1,104 @@
+robot:
+  id: fourier_gr1
+  name: Fourier Intelligence GR-1 Humanoid
+  manufacturer: Fourier Intelligence
+  type: humanoid
+  status: AVAILABLE
+
+kinematics:
+  total_joints: 32
+  active_dof: 28
+  root_link: base_link
+  joint_names:
+    - waist_yaw_joint
+    - waist_pitch_joint
+    - waist_roll_joint
+    - head_yaw_joint
+    - head_pitch_joint
+    - head_roll_joint
+    - left_shoulder_pitch_joint
+    - left_shoulder_roll_joint
+    - left_shoulder_yaw_joint
+    - left_elbow_pitch_joint
+    - left_wrist_yaw_joint
+    - left_wrist_roll_joint
+    - left_wrist_pitch_joint
+    - right_shoulder_pitch_joint
+    - right_shoulder_roll_joint
+    - right_shoulder_yaw_joint
+    - right_elbow_pitch_joint
+    - right_wrist_yaw_joint
+    - right_wrist_roll_joint
+    - right_wrist_pitch_joint
+    - left_hip_roll_joint
+    - left_hip_yaw_joint
+    - left_hip_pitch_joint
+    - left_knee_pitch_joint
+    - left_ankle_pitch_joint
+    - left_ankle_roll_joint
+    - right_hip_roll_joint
+    - right_hip_yaw_joint
+    - right_hip_pitch_joint
+    - right_knee_pitch_joint
+    - right_ankle_pitch_joint
+    - right_ankle_roll_joint
+
+end_effectors:
+  left: fourier_dex_hand
+  right: fourier_dex_hand
+
+action_space:
+  type: joint_position
+  dimensions: 28
+  source_format: fourier_gr1_28d
+
+control:
+  frequency_hz: 50.0
+  stiffness:
+    arms: 80.0
+    legs: 100.0
+    waist: 100.0
+    head: 40.0
+  damping:
+    arms: 5.0
+    legs: 8.0
+    waist: 5.0
+    head: 2.0
+
+assets:
+  urdf_relative_path: assets/robots/gr1/gr1_t1.urdf
+  usd_relative_path: assets/robots/gr1/gr1_t1.usd
+
+default_joint_positions:
+  waist_yaw_joint: 0.0
+  waist_pitch_joint: 0.0
+  waist_roll_joint: 0.0
+  head_yaw_joint: 0.0
+  head_pitch_joint: 0.0
+  head_roll_joint: 0.0
+  left_shoulder_pitch_joint: 0.2
+  left_shoulder_roll_joint: 0.2
+  left_shoulder_yaw_joint: 0.0
+  left_elbow_pitch_joint: -0.4
+  left_wrist_yaw_joint: 0.0
+  left_wrist_roll_joint: 0.0
+  left_wrist_pitch_joint: 0.0
+  right_shoulder_pitch_joint: 0.2
+  right_shoulder_roll_joint: -0.2
+  right_shoulder_yaw_joint: 0.0
+  right_elbow_pitch_joint: -0.4
+  right_wrist_yaw_joint: 0.0
+  right_wrist_roll_joint: 0.0
+  right_wrist_pitch_joint: 0.0
+  left_hip_roll_joint: 0.0
+  left_hip_yaw_joint: 0.0
+  left_hip_pitch_joint: -0.1
+  left_knee_pitch_joint: 0.2
+  left_ankle_pitch_joint: -0.1
+  left_ankle_roll_joint: 0.0
+  right_hip_roll_joint: 0.0
+  right_hip_yaw_joint: 0.0
+  right_hip_pitch_joint: -0.1
+  right_knee_pitch_joint: 0.2
+  right_ankle_pitch_joint: -0.1
+  right_ankle_roll_joint: 0.0

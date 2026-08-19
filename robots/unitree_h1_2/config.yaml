@@ -1,0 +1,92 @@
+robot:
+  id: unitree_h1_2
+  name: Unitree H1-2 Humanoid (27-DoF)
+  manufacturer: Unitree Robotics
+  type: humanoid
+  status: AVAILABLE
+
+kinematics:
+  total_joints: 27
+  active_dof: 27
+  root_link: pelvis
+  joint_names:
+    - waist_yaw_joint
+    - left_shoulder_pitch_joint
+    - left_shoulder_roll_joint
+    - left_shoulder_yaw_joint
+    - left_elbow_joint
+    - left_wrist_roll_joint
+    - left_wrist_pitch_joint
+    - left_wrist_yaw_joint
+    - right_shoulder_pitch_joint
+    - right_shoulder_roll_joint
+    - right_shoulder_yaw_joint
+    - right_elbow_joint
+    - right_wrist_roll_joint
+    - right_wrist_pitch_joint
+    - right_wrist_yaw_joint
+    - left_hip_yaw_joint
+    - left_hip_roll_joint
+    - left_hip_pitch_joint
+    - left_knee_joint
+    - left_ankle_pitch_joint
+    - left_ankle_roll_joint
+    - right_hip_yaw_joint
+    - right_hip_roll_joint
+    - right_hip_pitch_joint
+    - right_knee_joint
+    - right_ankle_pitch_joint
+    - right_ankle_roll_joint
+
+end_effectors:
+  left: inspire_hand
+  right: inspire_hand
+
+action_space:
+  type: joint_position
+  dimensions: 27
+  source_format: unitree_h1_27d
+
+control:
+  frequency_hz: 50.0
+  stiffness:
+    arms: 80.0
+    legs: 120.0
+    waist: 100.0
+  damping:
+    arms: 5.0
+    legs: 8.0
+    waist: 5.0
+
+assets:
+  urdf_relative_path: assets/robots/h1_2/h1_2.urdf
+  usd_relative_path: assets/robots/h1_2/h1_2.usd
+
+default_joint_positions:
+  waist_yaw_joint: 0.0
+  left_shoulder_pitch_joint: 0.2
+  left_shoulder_roll_joint: 0.2
+  left_shoulder_yaw_joint: 0.0
+  left_elbow_joint: -0.4
+  left_wrist_roll_joint: 0.0
+  left_wrist_pitch_joint: 0.0
+  left_wrist_yaw_joint: 0.0
+  right_shoulder_pitch_joint: 0.2
+  right_shoulder_roll_joint: -0.2
+  right_shoulder_yaw_joint: 0.0
+  right_elbow_joint: -0.4
+  right_wrist_roll_joint: 0.0
+  right_wrist_pitch_joint: 0.0
+  right_wrist_yaw_joint: 0.0
+  left_hip_yaw_joint: 0.0
+  left_hip_roll_joint: 0.0
+  left_hip_pitch_joint: -0.1
+  left_knee_joint: 0.2
+  left_ankle_pitch_joint: -0.1
+  left_ankle_roll_joint: 0.0
+  right_hip_yaw_joint: 0.0
+  right_hip_roll_joint: 0.0
+  right_hip_pitch_joint: -0.1
+  right_knee_joint: 0.2
+  right_ankle_pitch_joint: -0.1
+  right_ankle_roll_joint: 0.0

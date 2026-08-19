@@ -1,0 +1,25 @@
+experiment:
+  name: agibot_g1_cosmos_banana_in_bowl
+  description: Evaluation of AgiBot G1 Omnipicker on BananaInBowlTask using Cosmos 3 Edge
+
+robot:
+  id: agibot_g1
+
+policy:
+  id: cosmos
+  host: localhost
+  port: 8000
+  action_dim: 29
+
+task:
+  id: banana_in_bowl
+  max_steps: 500
+
+simulation:
+  backend: isaac_sim
+  dt: 0.02
+  headless: false
+
+evaluation:
+  episodes: 1
+  results_dir: results
